@@ -1,5 +1,3 @@
-<img width="1008" height="1027" alt="ml projrct" src="https://github.com/user-attachments/assets/f4bc7560-e9b9-4e11-b3e9-e823293d3d5e" />
-﻿# Mental-Health-Score
  # 🧠  Mental Health Score Predictor
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python&logoColor=white)
