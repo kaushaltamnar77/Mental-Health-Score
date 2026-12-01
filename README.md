@@ -1,5 +1,6 @@
+<img width="1008" height="1027" alt="ml projrct" src="https://github.com/user-attachments/assets/f4bc7560-e9b9-4e11-b3e9-e823293d3d5e" />
 ﻿# Mental-Health-Score
- # 🧠 Mansik Santulan — Mental Health Score Predictor
+ # 🧠  Mental Health Score Predictor
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -197,6 +198,8 @@ Accepts user lifestyle metrics in JSON format and returns the predicted Mental H
 ## 🙌 Acknowledgments
 
 - Dataset sourced from the **Student Social Media and Mental Health Impact** dataset.
-- 
+
+-<img width="1008" height="1027" alt="ml projrct" src="https://github.com/user-attachments/assets/8f24268b-5e7d-44b5-9124-37762fc970b2" />
+ 
 <img width="2048" height="3076" alt="127 0 0 1_5500_index html (6)" src="https://github.com/user-attachments/assets/d1550dfe-26e2-4b0b-ab30-ce10dbf1b98f" />
 <img width="2048" height="3154" alt="127 0 0 1_5500_index html (5)" src="https://github.com/user-attachments/assets/4405a463-2654-487e-bf72-6c67b59c4ca0" />
